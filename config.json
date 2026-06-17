@@ -1,0 +1,80 @@
+﻿{
+  "jobTitles": [
+    "Python Developer",
+    "Gen AI Engineer",
+    "AI/ML Engineer",
+    "MLOps Engineer",
+    "Data Scientist",
+    "AI Engineer"
+  ],
+  "mustHaveSkills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "Data Analysis",
+    "OOP",
+    "Git",
+    "SQL",
+    "REST API"
+  ],
+  "niceToHaveSkills": [
+    "Scikit-learn",
+    "PyTorch",
+    "TensorFlow",
+    "MLflow",
+    "FastAPI",
+    "Django",
+    "Flask",
+    "Pandas",
+    "Cloud",
+    "Docker"
+  ],
+  "dailyTarget": 50,
+  "minFitScore": 62,
+  "priorityThresholds": {
+    "high": 80,
+    "medium": 68
+  },
+  "remoteBoost": true,
+  "maxRequiredExperienceYears": 0,
+  "minimumHourlyPay": 0,
+  "minimumAnnualPay": 0,
+  "baseResumePath": "",
+  "searchDepth": 2,
+  "searchConcurrency": 64,
+  "searchTimeoutSeconds": 7,
+  "excludedTitlePatterns": [
+    "manager",
+    "principal engineer"
+  ],
+  "enabledSources": [
+    "Dice",
+    "LinkedIn",
+    "BuiltIn",
+    "Remotive",
+    "Jobicy",
+    "The Muse",
+    "Infosys Careers",
+    "Greenhouse",
+    "Lever",
+    "SmartRecruiters",
+    "Ashby",
+    "Workday",
+    "Wellfound",
+    "Kforce",
+    "TEKsystems",
+    "Robert Half",
+    "Insight Global",
+    "Vaco",
+    "Akkodis",
+    "Randstad",
+    "Apex Systems",
+    "Collabera",
+    "Motion Recruitment",
+    "The Judge Group",
+    "Experis",
+    "iCIMS",
+    "Indeed"
+  ],
+  "defaultResume": ""
+}
